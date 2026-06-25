@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Earth Live - Терминатор с ручным UTC</title>
+    <link rel="stylesheet" href="/static/styles.css">
+    <script type="importmap">
+        {
+          "imports": {
+            "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+          }
+        }
+    </script>
+</head>
+<body>
+
+<div id="panel">
+    <div class="title">🌍 Earth Live · Терминатор (гражданские сумерки)</div>
+    <div id="utc">🕒 UTC: --:--:--</div>
+    <div id="season">🌱 Сезон: --</div>
+    <div id="terminator">🌓 Параметры: --</div>
+
+    <div class="utc-control">
+        <label>🕹️ РУЧНОЙ РЕЖИМ (тест терминатора)</label>
+        <div class="utc-input-group">
+            <input type="datetime-local" id="customUtcInput" step="1">
+            <button id="applyUtcBtn">⏱️ Применить UTC</button>
+            <button id="resetLiveBtn" class="reset-btn">🔄 Вернуть реальное время</button>
+        </div>
+        <div class="note">⭐ Для теста: установите "2026-01-15T01:00" или любую дату. Терминатор обновится мгновенно.</div>
+    </div>
+    <div style="margin-top: 6px;"><span class="live-status"></span> <span id="modeLabel">реальное время</span></div>
+</div>
+
+<script type="module" src="/static/script.js"></script>
+</body>
+</html>
